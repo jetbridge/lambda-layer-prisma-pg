@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@types/node": "latest",
-    "aws-cdk": "1.111.0",
+    "aws-cdk": "1.203.0",
     "jest-diff": "^27.0.6",
     "ts-node": "latest",
     "typescript": "latest"
